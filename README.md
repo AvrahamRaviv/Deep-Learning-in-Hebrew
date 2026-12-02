@@ -5,6 +5,12 @@
 </h1>
 Add a star if the repository helped you 😊
 
+<p align="center">
+  <a href="https://ko-fi.com/S4P72BOK4H">
+    <img src="https://img.shields.io/badge/☕%20Support%20the%20book-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support the book on Ko-fi">
+  </a>
+</p>
+
 ![MDLH](https://github.com/AvrahamRaviv/Deep-Learning-in-Hebrew/assets/56107590/805789c8-3a48-4e31-ac7a-dd90a2dee94a)
 
 For any issue please contact us at Avrahamsapir1@gmail.com.
